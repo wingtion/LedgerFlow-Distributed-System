@@ -54,7 +54,7 @@ Full observability into the request lifecycle.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/LedgerFlow-Distributed-System.git
+    git clone https://github.com/wingtion/LedgerFlow-Distributed-System.git
     ```
 
 2.  **Start Infrastructure:**
@@ -67,7 +67,7 @@ Full observability into the request lifecycle.
     Open the solution in Visual Studio and start all 4 projects (`PaymentAPI`, `Orchestrator`, `Wallet`, `BankAdapter`).
 
 4.  **Test with Swagger:**
-    *   Go to `localhost:5001/swagger` (PaymentAPI).
+    *   Go to `localhost:7176/swagger` (PaymentAPI).
     *   POST `/api/payment` with Amount: `100`.
 
 5.  **View Traces:**
