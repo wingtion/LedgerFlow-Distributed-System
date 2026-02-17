@@ -1,0 +1,6 @@
+@LedgerFlow.PaymentAPI_HostAddress = http://localhost:5229
+
+GET {{LedgerFlow.PaymentAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

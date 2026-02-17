@@ -1,0 +1,6 @@
+@LedgerFlow.Wallet_HostAddress = http://localhost:5055
+
+GET {{LedgerFlow.Wallet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
